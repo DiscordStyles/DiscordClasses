@@ -87,7 +87,10 @@ $classmap: (
 			'children': '.headerChildren_XH4OpX',
 			'bannerImg': '.bannerImg_XH4OpX',
 			'animatedContainer': '.animatedContainer_XH4OpX',
-			'search': '.searchBar_u88IQl'
+			'search': '.searchBar_u88IQl',
+			'searchBar': (
+				'button': '.button_F7qvhY'
+			)
 		),
 		'dms': (
 			'container': '.privateChannels_u88IQl',
@@ -96,13 +99,14 @@ $classmap: (
 			'interactive': '.interactive_nl_k3a',
 			'interactiveSelected': '.interactiveSelected_zln_tS',
 			'layout': '.layout_TBNqol',
+			'avatar': '.avatar_TBNqol',
+			'wrapper': '.wrapper_XpIUHy',
 			'selected': '.selected_nl_k3a',
 			'searchBar': '.searchBar_wVFOQW',
 			'popover': '.popover_yDAPhH'
 		),
 		//The list of channels in a guild
-		'channels':
-			(
+		'channels': (
 				'scroller': '.scroller_ysO7Gy',
 				'content': '.content_JFqgFB',
 				'unreadBar': '.bar_t1P8Sn',
@@ -116,8 +120,7 @@ $classmap: (
 				)
 			),
 		//Individual channel in the left hand channel list of a guild
-		'channel':
-			(
+		'channel': (
 				'container': '.containerDefault_Wx6SnQ',
 				'containerSelected': '.selected_Wx6SnQ',
 				'channelSelected': '.selectedChannel_Wx6SnQ',
@@ -512,7 +515,7 @@ $classmap: (
 		'footer': '.footer__KoJTP',
 		'modalContent': '.modalContent__F9ieB',
 		'backdrop': '.backdrop__78332',
-    'withLayer': '.withLayer__78332',
+		'withLayer': '.withLayer__78332',
 		'user': (
 			'username': '.username_Lj8I29',
 			'relations': (
